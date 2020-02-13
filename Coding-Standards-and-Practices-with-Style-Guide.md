@@ -1,7 +1,5 @@
 This is a living document and can change at any time.
  
-## Coding Standards and Practices with Style Guide
-
 This project follows a modified version of the [JSF-AV](http://www.stroustrup.com/JSF-AV-rules.pdf) rules and its descriptors:
 - Rules containing **may** are optional. They are not required and are a weak suggestion.
 - Rules containing **should** are advisory. They strongly suggest the way of doing things.
