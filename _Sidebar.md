@@ -12,7 +12,8 @@
 - [[Templates|Coding-Standards-and-Practices-with-Style-Guide#templates]]  
 - [[Preprocessor commands|Coding-Standards-and-Practices-with-Style-Guide#preprocessor-commands]]  
 - [[Miscellaneous|Coding-Standards-and-Practices-with-Style-Guide#miscellaneous]]  
-[[Pull Request Guidelines|Pull-Request-Guidelines]]
-- [[]]
-- [[]]
-- [[]]
+
+[[Pull Request Guidelines|Pull-Request-Guidelines]]  
+- [[Focus on one issue|Pull-Request-Guidelines#try-to-keep-pull-requests-focused-on-one-issue]]
+- [[Separate out white-space-only changes|Pull-Request-Guidelines#reserve-white-space-only-changes-to-separate-prs]]
+- [[Documentation should be its own PR|Pull-Request-Guidelines#avoid-mixing-large-blocks-of-documentation-style-comments-within-an-issue-pr]]
