@@ -6,11 +6,11 @@ This project follows a modified version of the [JSF-AV](http://www.stroustrup.co
 - Rules containing **will** are intended to be mandatory. These rules are expected to have exceptions.
 - Rules containing **shall** are strictly mandatory. PRs breaking a **shall** rule are immediately rejected.
 
-#### Rule 0
+#### Rule 0)
 All efforts **should** be made to follow the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
 
 ### Tabs vs Spaces
-#### Rule 1
+#### Rule 1)
 Tabs **will not** be used as a whitespace separator.
 
 **Rationale:** Readability.
@@ -21,9 +21,9 @@ Tabs are system-dependent. Spaces are not. What is readable on your machine beco
  - Strings intended to be written to a file, parsed by XML, or input to a shader compiler **shall not** contain tabs or the `'\t'` character.
  - Strings intended for developer-only output such as outputting to Visual Studio's Output Window or formatting an error message **may** contain the `'\t'` character.
  - Specifications documenting the use of the `'\t'` character as a requirement **should** be followed. E.g. parsing HTTP header network packets
- 
+
 ### Braces
-#### Rule 2
+#### Rule 2)
 Braces **shall** follow a variant of the One True Brace Style.
 
 This is a modified K&R style (sometimes called Egyptian) where the opening brace is on the same line as the function signature or control block keyword and the closing brace is on its own line:
@@ -55,12 +55,12 @@ Scope blocks defined in this way can easily be converted to functions.
  FunctionCallWithLambdaArgument([](...) {...});
  ```
 
-#### Rule 3
+#### Rule 3)
 Control blocks **shall** always be enclosed by braces even if the enclosing block is empty.
 
 **Rationale:** Readability.
 
-#### Rule 4
+#### Rule 4)
 Empty control blocks **should** contain a comment that it is empty on purpose.
 ```
 class Foo {
@@ -78,11 +78,11 @@ Foo::~Foo() {
 **Exceptions:**
  - Short Lambdas blocks **may** be empty.
 
-#### Rule 5
+#### Rule 5)
 Control blocks **shall** contain a space before the opening brace.
 
 ### Comments
-#### Rule 6
+#### Rule 6)
 Code **should** be readable and understandable without comments.
 
 **Rationale:** Comments and function documentation go stale very quickly.
@@ -90,7 +90,7 @@ Code **should** be readable and understandable without comments.
 **Exceptions:**
  - Code **shall** document exceptions to rules or potentially confusing algorithms.
 
-#### Rule 7
+#### Rule 7)
 Multi-line comments **should** use C++-style comments:
 ```
 //This is a comment
@@ -125,7 +125,7 @@ ornare orci. Praesent augue orci, ullamcorper eget lacus ac, elementum fringilla
 */
  ```
 
-#### Rule 8
+#### Rule 8)
 C++-style comments **will not** contain a leading space between the comment designator and the comment.
 
 **Rationale:** Style
@@ -134,12 +134,12 @@ C++-style comments **will not** contain a leading space between the comment desi
  - Code **should** try to remain consistent within a single file.
 
 ### Indentation
-#### Rule 9
+#### Rule 9)
 All indentation levels **shall** be a multiple of four (4) spaces.
 
 **Rationale:** Style
 
-#### Rule 10
+#### Rule 10)
 The contents of a namespace declaration **will not** be indented.
 
 **Rationale:** Readability and reduction of "arrow code"
@@ -148,7 +148,7 @@ The contents of a namespace declaration **will not** be indented.
 - Forward declaring a type that is part of a namespace **may** be indented.
 
 ### Parenthesis
-#### Rule 11
+#### Rule 11)
 Control blocks **will not** contain a leading space between the control block keyword and the opening parenthesis:
 ```
 if(a) {
@@ -161,13 +161,13 @@ if(a) {
 **Exceptions:**
  - Code **should** try to remain consistent within a single file.
 
-#### Rule 12
+#### Rule 12)
 Parenthesis **may** be used to override order of operations even if the order is unchanged.
 
 **Rationale:** Readability
 
 ### Functions
-#### Rule 13
+#### Rule 13)
 All free functions **will** have a corresponding function declaration at the top of the enclosing file where possible.
 
 **Exceptions:**
@@ -177,7 +177,7 @@ All free functions **will** have a corresponding function declaration at the top
  - Readability.
  - Ease of finding the function.
 
-#### Rule 14
+#### Rule 14)
 Default arguments ***shall** be declared in the function declaration and **will** be noted with a comment in the function definition.
 ```
 void foo(int a, int b = 0);
@@ -188,38 +188,38 @@ void foo(int a, int b /*= 0 */) {
 ```
 
 ### User-defined types (Classes)
-#### Rule 15
+#### Rule 15)
 The keyword `class` **shall** be used for any user-defined type that contains member functions.
 
 **Rationale:** Style
 
-#### Rule 16
+#### Rule 16)
 Access modifiers for class **will** be declared in `public`, `protected`, `private` order.
 
 **Rationale:** Readability
 
-#### Rule 17
+#### Rule 17)
 There **will** only be one declaration of each access modifier.
 
 **Exceptions:**
  - More than one **may** be declared when used in conjunction with `decltype(auto)`.
 
 ### User-defined types (Structs)
-#### Rule 18
+#### Rule 18)
 The keyword `struct` **shall** be used for any user-defined type that contains only data members.
 
 **Rationale:** Style
 
 ### Templates
-#### Rule 19
+#### Rule 19)
 Template parameter lists **shall not** contain the keyword `class`
 
 **Rationale:** `typename` is more clear and must be used in cases where scope is involved.
 
-#### Rule 20
+#### Rule 20)
 Templates **shall not** be used if the only rationale for their use is reducing code duplication.
 
-#### Rule 21
+#### Rule 21)
 Explicit specialization as a form of customization for function templates **shall not** be used.
 
 Use normal function overloading instead.
@@ -229,25 +229,25 @@ Use normal function overloading instead.
  - See Walter E. Brown's [talk](https://www.youtube.com/watch?v=NIDEjY5ywqU) on the subject of templates.
 
 ### Preprocessor commands
-#### Rule 22
+#### Rule 22)
 Multiple inclusion **shall** be prevented using `#pragma once`.
 
 **Rationale:** `#pragma once` is supported by every major compiler.
 
 ### Macros
-#### Rule 23
+#### Rule 23)
 Macros **should not** be used.
 
 **Exceptions:**
 - Token pasting with `__LINE__` and `__FILE__` **may** be required.
 
 ### Miscellaneous
-#### Rule 24
+#### Rule 24)
 The keyword `typedef` **shall not** be used.
 
 **Rationale:** It has been replaced by `using`
 
-#### Rule 25
+#### Rule 25)
 The keyword `volatile` **shall not** be used as a thread-safe construct.
 
 **Rationale:** Replaced by `std::atomic` and the various critical section lock types.
