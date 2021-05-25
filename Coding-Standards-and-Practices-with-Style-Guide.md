@@ -234,20 +234,29 @@ Multiple inclusion **shall** be prevented using `#pragma once`.
 
 **Rationale:** `#pragma once` is supported by every major compiler.
 
-### Macros
 #### Rule 23)
+The specific header `<bits/stdc++.h>` **shall not** be included under any circumstances.
+
+**Rationale:**
+Using the header is the cause of many problems in code:
+- It is not portable (it does not exist in MSVC contexts);
+- It is bad practice;
+- It re-enforces negative learning by not having to learn which headers are required and which are not;
+
+### Macros
+#### Rule 24)
 Macros **should not** be used.
 
 **Exceptions:**
 - Token pasting with `__LINE__` and `__FILE__` **may** be required.
 
 ### Miscellaneous
-#### Rule 24)
+#### Rule 25)
 The keyword `typedef` **shall not** be used.
 
 **Rationale:** It has been replaced by `using`
 
-#### Rule 25)
+#### Rule 26)
 The keyword `volatile` **shall not** be used as a thread-safe construct.
 
 **Rationale:** Replaced by `std::atomic` and the various critical section lock types.
