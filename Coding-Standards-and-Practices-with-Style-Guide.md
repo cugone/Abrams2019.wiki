@@ -178,7 +178,7 @@ All free functions **will** have a corresponding function declaration at the top
  - Ease of finding the function.
 
 #### Rule 14)
-Default arguments ***shall** be declared in the function declaration and **will** be noted with a comment in the function definition.
+Default arguments **shall** be declared in the function declaration and **will** be noted with a comment in the function definition.
 ```
 void foo(int a, int b = 0);
 //...
