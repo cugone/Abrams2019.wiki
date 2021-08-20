@@ -250,6 +250,9 @@ Macros **should not** be used.
 **Exceptions:**
 - Token pasting with `__LINE__` and `__FILE__` **may** be required.
 
+**Note:**
+The exception to this rule is deprecated as of the full adoption of C++20 and will be removed when Visual Studio 2022 enters public release.
+
 ### Miscellaneous
 #### Rule 25)
 The keyword `typedef` **shall not** be used.
